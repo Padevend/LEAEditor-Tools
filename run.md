@@ -1,0 +1,1 @@
+pnpm add react react-dom monaco-editor zustand clsx && pnpm add -D typescript vite @vitejs/plugin-react tailwindcss postcss autoprefixer electron electron-builder concurrently wait-on cross-env @types/node @types/react @types/react-dom eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin
